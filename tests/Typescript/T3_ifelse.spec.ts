@@ -19,8 +19,6 @@ console.log("Uk");
 }
 })
 
-
-
 test('Login1', async ({ page }) => {
 
 let a:number =10;
